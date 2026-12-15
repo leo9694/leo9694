@@ -4,15 +4,17 @@
 
 [Portfólio](https://leogabriel.shop/) · [LinkedIn](https://www.linkedin.com/in/leonardo-gabriel-42a861210/) · [Código do portfólio](https://github.com/leo9694/portfolio-leonardo-gabriel)
 
-Desenvolvo aplicações web para equipes comerciais e operacionais. Na Norte Sul Sementes, sou responsável pela área de TI e acompanho os sistemas desde o levantamento de requisitos até o suporte em produção.
+Desenvolvo sistemas para quem vende, confere pedidos e atende clientes. Na Norte Sul Sementes, sou responsável pela área de TI. Converso com as equipes, desenho os fluxos, implemento as integrações e acompanho o uso em produção.
 
 ## Projetos selecionados
 
-| Projeto | O que desenvolvi |
-| --- | --- |
-| Força de vendas | Aplicação web instalável com pedidos, carteira de clientes e operação offline integrada ao ERP Sankhya. |
-| Conferência de pedidos | Painel para acompanhar o fluxo de conferência, com integração ao ERP e comunicação por WhatsApp em tempo real. |
-| Meu Financeiro | Aplicativo pessoal com assistente de IA, API em Node.js e armazenamento local em SQLite. |
+| Projeto | Problema que resolvi | Tecnologias |
+| --- | --- | --- |
+| Força de vendas | Permitir que vendedores consultem clientes e registrem pedidos mesmo sem conexão. | PWA, Node.js, ERP Sankhya |
+| Conferência de pedidos | Reunir o acompanhamento de pedidos e o atendimento por WhatsApp em um painel. | Express, APIs REST, Socket.IO |
+| Meu Financeiro | Consultar e organizar finanças pessoais com assistência de IA e armazenamento local. | Node.js, SQLite, API da OpenAI |
+
+[Ver detalhes dos projetos no LinkedIn](https://www.linkedin.com/in/leonardo-gabriel-42a861210/details/projects/)
 
 ## Experiência técnica
 
