@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="240" viewBox="0 0 1120 240" role="img" aria-labelledby="title">
+<title id="title">Leonardo Gabriel · Desenvolvedor Full Stack</title>
+<defs>
+  <linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#081725"/><stop offset=".5" stop-color="#102b41"/><stop offset="1" stop-color="#226878"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="#081725"/><stop offset=".45" stop-color="#081725" stop-opacity=".88"/><stop offset=".74" stop-color="#081725" stop-opacity="0"/></linearGradient>
+  <clipPath id="frame"><rect width="1120" height="240" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="url(#sky)" d="M0 0H1120V240H0Z"/>
+<circle cx="885" cy="101" r="96" fill="#72f6d4" opacity=".05"/>
+<circle cx="885" cy="101" r="75" fill="#72f6d4" opacity=".1"/>
+<circle cx="885" cy="101" r="54" fill="#9ef9d7"/>
+<path fill="#ecfffb" d="M701 43l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM1017 28l1 4 4 1-4 1-1 4-1-4-4-1 4-1zM776 26h3v3h-3zM650 90h3v3h-3zM955 59h3v3h-3zM1063 53h3v3h-3z"/>
+<path fill="#318c8d" d="M470 200 680 99 716 117 792 71 852 126 886 108 936 140 1072 41 1120 70V240H470Z"/>
+<path fill="#56b7ae" d="M792 71 852 126 812 112 805 125 779 99 752 112ZM1072 41 1120 70V100L1070 69 1044 81Z"/>
+<path fill="#15556b" d="M420 166 645 75 747 147 793 137 890 182 977 122 1017 136 1120 84V240H420Z"/>
+<path fill="#10374a" d="M410 197 665 128 821 194 891 178 976 147 1120 130V240H410Z"/>
+<g fill="#081d2b">
+<path transform="translate(630 212) scale(0.66)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(651 221) scale(0.91)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(672 228) scale(0.53)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(693 232) scale(0.99)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(714 232) scale(0.89)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(735 229) scale(0.31)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(756 224) scale(0.67)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(777 221) scale(0.60)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(798 218) scale(0.40)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(819 218) scale(0.57)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(840 219) scale(0.61)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(861 220) scale(0.34)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(882 219) scale(0.77)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(903 215) scale(0.89)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(924 208) scale(0.37)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(945 197) scale(1.01)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(966 184) scale(0.90)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(987 171) scale(0.98)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(1008 159) scale(0.39)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(1029 149) scale(0.31)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(1050 140) scale(0.41)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(1071 132) scale(0.93)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(1092 123) scale(0.98)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(1113 112) scale(1.01)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path transform="translate(1134 97) scale(0.30)" d="M0 -84 -14 -52 -8 -52 -21 -30 -13 -30 -27 -4 -4 -4 -4 6 4 6 4 -4 27 -4 13 -30 21 -30 8 -52 14 -52Z"/>
+<path d="M540 240V176Q770 248 952 167T1120 70V240Z"/>
+</g>
+<path fill="url(#fade)" d="M0 0H1120V240H0Z"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="54" y="60" font-size="18" font-weight="700" letter-spacing="3" fill="#76ebca">DESENVOLVEDOR FULL STACK</text>
+<text x="50" y="137" font-size="68" font-weight="700" letter-spacing="-2" fill="#f4fbff">Leonardo Gabriel</text>
+<text x="54" y="190" fill="#c3dce8" font-size="26">React  ·  TypeScript  ·  Node.js  ·  Integrações</text>
+</g></g></svg>
