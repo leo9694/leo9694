@@ -6,9 +6,9 @@
 
 ## Como trabalho
 
-Sou o Leonardo, de **Jaciara, MT**. Trabalho com TI há cerca de 10 anos. Entrei na **Norte Sul Sementes** como assistente e hoje sou gerente de TI. Continuo programando e acompanho de perto as equipes de vendas, estoque e atendimento.
+Sou o Leonardo, de **Jaciara, MT**. Trabalho com TI há cerca de 10 anos. Entrei na **Norte Sul Sementes** como assistente de TI. Hoje atuo como **desenvolvedor full stack e responsável pela TI** da empresa. Desenvolvo sistemas para as equipes de vendas, estoque e atendimento e também cuido da infraestrutura e do suporte.
 
-Cuido das aplicações desde a primeira conversa com a equipe até a manutenção em produção. Também desenvolvi um chat interno com a **API oficial do WhatsApp**. Usei Node.js e Express para receber mensagens por webhooks e atualizar a conversa na tela de quem faz o atendimento.
+Acompanho cada projeto desde a primeira conversa com a equipe até a manutenção em produção. Também desenvolvi um chat interno com a **API oficial do WhatsApp**. Usei Node.js e Express para receber mensagens por webhooks e atualizar a conversa na tela de quem faz o atendimento.
 
 Sou técnico em Informática e cursei Ciência da Computação na UFMT, onde comecei a desenvolver para a web. Antes de trabalhar no setor agrícola, desenvolvi e mantive sistemas de compensação previdenciária na **WebTech** com Ruby on Rails e PostgreSQL.
 
