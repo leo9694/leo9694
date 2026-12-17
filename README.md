@@ -1,7 +1,7 @@
 ![Leonardo Gabriel — Desenvolvedor Full Stack com React, TypeScript e Node.js](assets/paisagem.svg)
 
 <p align="center">
-  <a href="#projetos-em-destaque"><strong>Projetos</strong></a>　·　<a href="#tecnologias"><strong>Tecnologias</strong></a>　·　<a href="https://www.linkedin.com/in/leonardo-gabriel-42a861210/"><strong>LinkedIn</strong></a>　·　<a href="https://leogabriel.shop/"><strong>Portfólio web</strong></a>　·　<a href="https://github.com/leo9694/portfolio-leonardo-gabriel">Código do site</a>
+  <a href="#projetos-em-destaque"><strong>Projetos</strong></a>　·　<a href="#tecnologias"><strong>Tecnologias</strong></a>　·　<a href="https://www.linkedin.com/in/leonardo-gabriel9/"><strong>LinkedIn</strong></a>　·　<a href="https://leogabriel.shop/"><strong>Portfólio web</strong></a>　·　<a href="https://github.com/leo9694/portfolio-leonardo-gabriel">Código do site</a>
 </p>
 
 ## Como trabalho
